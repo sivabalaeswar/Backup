@@ -1,0 +1,9 @@
+[submodule "NiRa-Android"]
+	path = NiRa-Android
+	url = https://github.com/sivabalaeswar/NiRa-Android.git
+[submodule "AaNira"]
+	path = AaNira
+	url = https://github.com/sivabalaeswar/AaNira.git
+[submodule "Aadhini-AI"]
+	path = Aadhini-AI
+	url = https://github.com/sivabalaeswar/Aadhini-AI.git
